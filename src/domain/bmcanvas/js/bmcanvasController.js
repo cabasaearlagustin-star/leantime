@@ -176,9 +176,6 @@ leantime.bmcanvasController = (function () {
 
     };
 
-	var setRowHeights() = function () {
-	};
-
     var initFilterBar = function () {
 
         jQuery(window).bind("load", function () {

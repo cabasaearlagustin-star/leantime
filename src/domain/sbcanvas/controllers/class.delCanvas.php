@@ -4,7 +4,7 @@
  */
 namespace leantime\domain\controllers {
 
-    class delCanvas extends \leantime\library\canvas\controllerDelCanvas
+    class delCanvas extends \leantime\domain\controllers\delCanvas
     {
 		
 	    protected const CANVAS_NAME = 'sb';

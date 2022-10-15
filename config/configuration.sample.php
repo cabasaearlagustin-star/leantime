@@ -16,6 +16,7 @@ class config
     public $primarycolor = '#1b75bb';                     //Primary Theme color
     public $secondarycolor = '#81B1A8';                   //Secondary Theme Color
     public $defaultTimezone = 'America/Los_Angeles';      //Set default timezone
+    public $enableProjectType = false;                    //Enable to specifiy project type
     public $debug = 0;                                    //Debug flag
 
 

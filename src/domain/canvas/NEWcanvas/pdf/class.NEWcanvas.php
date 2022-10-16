@@ -24,20 +24,6 @@ namespace leantime\domain\pdf {
 
         }
         
-        /**
-         * htmlList - Layout element list (must be implemented)
-         *
-         * @access public
-         * @param  array  $recordsAry Array of canvas data records
-         * @return string HTML code
-         */
-        protected function htmlList(array $recordsAry): string
-        {
-			
-            return 'NOT IMPLEMENTED';
-
-        }
-		
         /***
          * reportGenerate - Generate report for module
          *
@@ -50,11 +36,11 @@ namespace leantime\domain\pdf {
         {
 
             // Retrieve canvas data
-            $sbCanvasRepo = new repositories\sbcanvas();
-            $sbCanvasAry = $sbCanvasRepo->getSingleCanvas($id);
-            !empty($sbCanvasAry) || die("Cannot find canvas with id '$id'");
-            $projectId = $sbCanvasAry[0]['projectId'];
-            $recordsAry = $sbCanvasRepo->getCanvasItemsById($id);
+            $NEWCanvasRepo = new repositories\NEWcanvas();
+            $NEWCanvasAry = $NEWCanvasRepo->getSingleCanvas($id);
+            !empty($NEWCanvasAry) || die("Cannot find canvas with id '$id'");
+            $projectId = $NEWCanvasAry[0]['projectId'];
+            $recordsAry = $NEWCanvasRepo->getCanvasItemsById($id);
             $projectsRepo = new repositories\projects();
             $projectAry = $projectsRepo->getProject($projectId);
             !empty($projectAry) || die("Cannot retrieve project id '$projectId'");
@@ -65,7 +51,7 @@ namespace leantime\domain\pdf {
             // Generate PDF content
             $pdf = new \YetiForcePDF\Document();
             $pdf->init();
-            $pdf->loadHtml($this->htmlReport($projectAry['name'], $sbCanvasAry[0]['title'], $recordsAry, $filter, $options));
+            $pdf->loadHtml($this->htmlReport($projectAry['name'], $NEWCanvasAry[0]['title'], $recordsAry, $filter, $options));
             return $pdf->render();
 
         }

@@ -76,7 +76,7 @@ leantime.sbCanvasController = (function () {
     //Functions
 
     var _initModals = function () {
-        jQuery(".canvasModal, #commentForm, #commentForm .deleteComment, ."+canvasName+"CanvasMilestone .deleteMilestone").nyroModal(canvasoptions);
+        jQuery("."+canvasName+"CanvasModal, #commentForm, #commentForm .deleteComment, ."+canvasName+"CanvasMilestone .deleteMilestone").nyroModal(canvasoptions);
     };
 
     var openModalManually = function (url) {

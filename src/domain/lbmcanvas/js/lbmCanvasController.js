@@ -9,7 +9,7 @@ leantime.lbmCanvasController = (function () {
 		var nbRows = 2;
         var rowHeight = jQuery("html").height()- 320 - 20 * nbRows;
 		
-        var firstRowHeight = rowHeight * 0.6;
+        var firstRowHeight = rowHeight * 0.666;
         jQuery("#firstRow div.contentInner").each(function(){
             if(jQuery(this).height() > firstRowHeight){
                 firstRowHeight = jQuery(this).height() + 25;
@@ -17,7 +17,7 @@ leantime.lbmCanvasController = (function () {
         });
         jQuery("#firstRow .column .contentInner").css("height", firstRowHeight);
 
-        var secondRowHeight = rowHeight * 0.4;
+        var secondRowHeight = rowHeight * 0.333;
         jQuery("#secondRow div.contentInner").each(function(){
             if(jQuery(this).height() > secondRowHeight){
                 secondRowHeight = jQuery(this).height() + 25;

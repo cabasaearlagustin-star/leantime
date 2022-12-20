@@ -75,12 +75,36 @@ namespace leantime\domain\controllers {
 
                         $this->tpl->setNotification($this->language->__('notification.passwords_dont_match'), "error");
 
+                        core\frontcontroller::redirect(BASE_URL."/auth/resetPw/".$_GET['id']);
+
                     }else{
 
-                        if($this->authService->changePW($_POST['password'], $_GET['id'])){
-                            $this->tpl->setNotification($this->language->__('notifications.passwords_changed_successfully'), "success");
+                        if ($this->usersService->checkPasswordStrength($_POST['password'])) {
+
+                            if($this->authService->changePW($_POST['password'], $_GET['id'])){
+                                $this->tpl->setNotification(
+                                    $this->language->__('notifications.passwords_changed_successfully'),
+                                    "success");
+
+                                core\frontcontroller::redirect(BASE_URL."/auth/login");
+
+                            }else{
+                                $this->tpl->setNotification(
+                                    $this->language->__('notifications.problem_resetting_password'),
+                                    "error");
+
+                                core\frontcontroller::redirect(BASE_URL."/auth/resetPw/".$_GET['id']);
+
+                            }
+
                         }else{
-                            $this->tpl->setNotification($this->language->__('notifications.problem_resetting_password'), "error");
+
+                            $this->tpl->setNotification(
+                                $this->language->__("notification.password_not_strong_enough"),
+                                'error'
+                            );
+
+                            core\frontcontroller::redirect(BASE_URL."/auth/resetPw/".$_GET['id']);
 
                         }
 
@@ -89,7 +113,8 @@ namespace leantime\domain\controllers {
                 }
             }
 
-            core\frontcontroller::redirect(BASE_URL."/auth/resetPw");
+            core\frontcontroller::redirect(BASE_URL."/auth/resetPw/");
+
         }
     }
 

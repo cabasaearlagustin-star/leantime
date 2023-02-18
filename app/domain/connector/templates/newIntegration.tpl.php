@@ -21,7 +21,7 @@
         <h3>New Integration</h3>
         <?=$provider->name ?><br />
 
-        <a class="btn btn-primary" href="<?=BASE_URL?>/connector/integration?=provider<?=$provider->id?>&step=connect">Click Here to Connect</a>
+        <a class="btn btn-primary" href="<?=BASE_URL?>/connector/integration?provider=<?=$provider->id?>&step=connect">Click Here to Connect</a>
 
     </div>
 </div>

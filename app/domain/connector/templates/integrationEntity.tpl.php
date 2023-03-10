@@ -1,5 +1,7 @@
 <?php
-    $provider = $this->get("provider")
+    $providerEntities = $this->get("providerEntities");
+    $provider = $this->get("provider");
+    $leantimeEntities = $this->get("leantimeEntities");
 ?>
 
 <div class="pageheader">
@@ -21,6 +23,25 @@
         <h3>Map Entity Here</h3>
         <?=$provider->name ?><br />
 
+        <p>What entities to you want to map</p>
+
+        <form method="post" action="<?=BASE_URL?>/connector/integration/?provider=<?=$provider->id?>&step=fields">
+            Leantime
+            <select name="leantimeEntities">
+                <?php foreach($leantimeEntities as $key => $entity){?>
+                    <option value="<?=$key ?>"><?=$entity['name'] ?></option>
+                <?php } ?>
+            </select>
+
+            <?=$provider->name ?>
+            <select name="providerEntities">
+                <?php foreach($providerEntities as $key => $entity){?>
+                    <option value="<?=$key?>"><?=$entity['name'] ?></option>
+                <?php } ?>
+            </select>
+
+            <input type="submit" value="Next" class="btn"/>
+        </form>
     </div>
 </div>
 

@@ -210841,3 +210841,681 @@ Stack trace:
 [07-Dec-2023 11:03:36 America/Los_Angeles] Cron run finished
 [07-Dec-2023 11:03:36 America/Los_Angeles] Xdebug: [Step Debug] Could not connect to debugging client. Tried: host.docker.internal:9003 (through xdebug.client_host/xdebug.client_port).
 [07-Dec-2023 11:03:36 America/Los_Angeles] Xdebug: [Step Debug] Could not connect to debugging client. Tried: host.docker.internal:9003 (through xdebug.client_host/xdebug.client_port).
+[08-Dec-2023 14:01:51 America/Los_Angeles] 2023-12-08T14:01:51-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:01:52 America/Los_Angeles] 2023-12-08T14:01:52-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:04:00 America/Los_Angeles] 2023-12-08T14:04:00-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:06:31 America/Los_Angeles] 2023-12-08T14:06:31-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:12:56 America/Los_Angeles] 2023-12-08T14:12:56-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:13:02 America/Los_Angeles] 2023-12-08T14:13:02-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:13:14 America/Los_Angeles] 2023-12-08T14:13:14-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:14:07 America/Los_Angeles] 2023-12-08T14:14:07-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:15:58 America/Los_Angeles] 2023-12-08T14:15:58-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:17:28 America/Los_Angeles] 2023-12-08T14:17:28-08:00 [warning] Uncaught Warning: Leantime\Core\Template::Leantime\Core\{closure}(): The script tried to access a property on an incomplete object. Please ensure that the class definition &quot;Leantime\Domain\Plugins\Models\Plugins&quot; of the object you are trying to operate on was loaded _before_ unserialize() gets called or provide an autoloader to load the class definition
+[08-Dec-2023 14:17:41 America/Los_Angeles] 2023-12-08T14:17:41-08:00 [warning] Uncaught Warning: foreach() argument must be of type array|object, null given
+[08-Dec-2023 14:19:13 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:19:14 America/Los_Angeles] Command Output: 
+  2023-12-08 14:19:13 Running [Callback] ........................... 35ms DONE
+
+
+[08-Dec-2023 14:19:14 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:19:14 America/Los_Angeles] 2023-12-08T14:19:14-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:20:13 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:20:13 America/Los_Angeles] Command Output: 
+  2023-12-08 14:20:13 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 14:20:13 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:20:13 America/Los_Angeles] 2023-12-08T14:20:13-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:21:13 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:21:13 America/Los_Angeles] Command Output: 
+  2023-12-08 14:21:13 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 14:21:13 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:21:13 America/Los_Angeles] 2023-12-08T14:21:13-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:22:13 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:22:13 America/Los_Angeles] Command Output: 
+  2023-12-08 14:22:13 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 14:22:13 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:22:13 America/Los_Angeles] 2023-12-08T14:22:13-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:23:13 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:23:13 America/Los_Angeles] Command Output: 
+  2023-12-08 14:23:13 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 14:23:13 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:23:13 America/Los_Angeles] 2023-12-08T14:23:13-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:23:55 America/Los_Angeles] 2023-12-08T14:23:55-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("501" given).
+[08-Dec-2023 14:30:12 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:30:12 America/Los_Angeles] Command Output: 
+  2023-12-08 14:30:12 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 14:30:12 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:30:12 America/Los_Angeles] 2023-12-08T14:30:12-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:31:34 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:31:34 America/Los_Angeles] Command Output: 
+  2023-12-08 14:31:34 Running [Callback] ........................... 31ms DONE
+
+
+[08-Dec-2023 14:31:34 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:31:34 America/Los_Angeles] 2023-12-08T14:31:34-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:34:05 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:34:05 America/Los_Angeles] Command Output: 
+  2023-12-08 14:34:05 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 14:34:05 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:34:05 America/Los_Angeles] 2023-12-08T14:34:05-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:35:05 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:35:05 America/Los_Angeles] Command Output: 
+  2023-12-08 14:35:05 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 14:35:05 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:35:05 America/Los_Angeles] 2023-12-08T14:35:05-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:36:05 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:36:05 America/Los_Angeles] Command Output: 
+  2023-12-08 14:36:05 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 14:36:05 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:36:05 America/Los_Angeles] 2023-12-08T14:36:05-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:37:21 America/Los_Angeles] 2023-12-08T14:37:21-08:00 [critical] Uncaught Error: Too few arguments to function Leantime\Domain\Oidc\Controllers\Login::run(), 0 passed in /Volumes/Source/Sites/leantime-oss/app/Core/Controller.php on line 100 and exactly 2 expected
+[08-Dec-2023 14:38:13 America/Los_Angeles] 2023-12-08T14:38:13-08:00 [critical] Uncaught Error: Leantime\Domain\Oidc\Controllers\Login::init(): Return value must be of type Symfony\Component\HttpFoundation\Response, none returned
+[08-Dec-2023 14:41:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:41:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:41:56 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 14:41:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:41:56 America/Los_Angeles] 2023-12-08T14:41:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:46:59 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:47:00 America/Los_Angeles] Command Output: 
+  2023-12-08 14:47:00 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 14:47:00 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:47:00 America/Los_Angeles] 2023-12-08T14:47:00-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:47:04 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:47:05 America/Los_Angeles] Command Output: 
+  2023-12-08 14:47:05 Running [Callback] ........................... 31ms DONE
+
+
+[08-Dec-2023 14:47:05 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:47:05 America/Los_Angeles] 2023-12-08T14:47:05-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:47:06 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:47:06 America/Los_Angeles] Command Output: 
+  2023-12-08 14:47:06 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 14:47:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:47:06 America/Los_Angeles] 2023-12-08T14:47:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:47:06 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:47:07 America/Los_Angeles] Command Output: 
+  2023-12-08 14:47:07 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 14:47:07 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:47:07 America/Los_Angeles] 2023-12-08T14:47:07-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:47:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:47:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:47:56 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 14:47:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:47:56 America/Los_Angeles] 2023-12-08T14:47:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:48:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:48:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:48:56 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 14:48:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:48:56 America/Los_Angeles] 2023-12-08T14:48:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:49:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:49:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:49:56 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 14:49:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:49:56 America/Los_Angeles] 2023-12-08T14:49:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:50:04 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:50:05 America/Los_Angeles] Command Output: 
+  2023-12-08 14:50:05 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 14:50:05 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:50:05 America/Los_Angeles] 2023-12-08T14:50:05-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:50:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:50:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:50:56 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 14:50:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:50:56 America/Los_Angeles] 2023-12-08T14:50:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:51:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:51:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:51:56 Running [Callback] ........................... 41ms DONE
+
+
+[08-Dec-2023 14:51:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:51:56 America/Los_Angeles] 2023-12-08T14:51:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:52:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:52:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:52:56 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 14:52:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:52:56 America/Los_Angeles] 2023-12-08T14:52:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:53:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:53:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:53:56 Running [Callback] ........................... 27ms DONE
+
+
+[08-Dec-2023 14:53:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:53:56 America/Los_Angeles] 2023-12-08T14:53:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:54:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:54:57 America/Los_Angeles] Command Output: 
+  2023-12-08 14:54:57 Running [Callback] ........................... 30ms DONE
+
+
+[08-Dec-2023 14:54:57 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:54:57 America/Los_Angeles] 2023-12-08T14:54:57-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:55:56 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:55:56 America/Los_Angeles] Command Output: 
+  2023-12-08 14:55:56 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 14:55:56 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:55:56 America/Los_Angeles] 2023-12-08T14:55:56-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:57:06 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:57:06 America/Los_Angeles] Command Output: 
+  2023-12-08 14:57:06 Running [Callback] ........................... 27ms DONE
+
+
+[08-Dec-2023 14:57:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:57:06 America/Los_Angeles] 2023-12-08T14:57:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:58:05 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:58:06 America/Los_Angeles] Command Output: 
+  2023-12-08 14:58:06 Running [Callback] ........................... 30ms DONE
+
+
+[08-Dec-2023 14:58:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:58:06 America/Los_Angeles] 2023-12-08T14:58:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 14:59:07 America/Los_Angeles] Cron run started
+[08-Dec-2023 14:59:07 America/Los_Angeles] Command Output: 
+  2023-12-08 14:59:07 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 14:59:07 America/Los_Angeles] Cron run finished
+[08-Dec-2023 14:59:07 America/Los_Angeles] 2023-12-08T14:59:07-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:00:06 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:00:06 America/Los_Angeles] Command Output: 
+  2023-12-08 15:00:06 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 15:00:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:00:06 America/Los_Angeles] 2023-12-08T15:00:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:01:06 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:01:06 America/Los_Angeles] Command Output: 
+  2023-12-08 15:01:06 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:01:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:01:06 America/Los_Angeles] 2023-12-08T15:01:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:02:05 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:02:06 America/Los_Angeles] Command Output: 
+  2023-12-08 15:02:06 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 15:02:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:02:06 America/Los_Angeles] 2023-12-08T15:02:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:03:06 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:03:07 America/Los_Angeles] Command Output: 
+  2023-12-08 15:03:07 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 15:03:07 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:03:07 America/Los_Angeles] 2023-12-08T15:03:07-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:04:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:04:59 America/Los_Angeles] Command Output: 
+  2023-12-08 15:04:59 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 15:04:59 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:04:59 America/Los_Angeles] 2023-12-08T15:04:59-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:05:05 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:05:06 America/Los_Angeles] Command Output: 
+  2023-12-08 15:05:06 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:05:06 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:05:06 America/Los_Angeles] 2023-12-08T15:05:06-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:05:33 America/Los_Angeles] PHP Fatal error:  A function with return type must return a value in /Volumes/Source/Sites/leantime-oss/app/Domain/Dashboard/Controllers/Home.php on line 150
+[08-Dec-2023 15:13:10 America/Los_Angeles] 2023-12-08T15:13:10-08:00 [critical] Uncaught syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Menu/Templates/headMenu.blade.php) (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Menu/Templates/headMenu.blade.php) (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Menu/Templates/headMenu.blade.php)
+[08-Dec-2023 15:13:45 America/Los_Angeles] 2023-12-08T15:13:45-08:00 [critical] Uncaught syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Menu/Templates/headMenu.blade.php) (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Menu/Templates/headMenu.blade.php) (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Menu/Templates/headMenu.blade.php)
+[08-Dec-2023 15:16:39 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:16:39 America/Los_Angeles] PHP Fatal error:  Uncaught Exception: DateTimeZone::__construct(): Unknown or bad timezone () in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php:101
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php(101): DateTimeZone->__construct('')
+#1 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(77): Leantime\Domain\Widgets\Hxcontrollers\Welcome->get()
+#2 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#3 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#6 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#7 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#8 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#9 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#10 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#11 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#12 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#13 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#14 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#15 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#16 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#18 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#19 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#21 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#22 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#23 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#24 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#25 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#26 {main}
+  thrown in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:17:26 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:17:26 America/Los_Angeles] PHP Fatal error:  Uncaught Exception: DateTimeZone::__construct(): Unknown or bad timezone () in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php:101
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php(101): DateTimeZone->__construct('')
+#1 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(77): Leantime\Domain\Widgets\Hxcontrollers\Welcome->get()
+#2 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#3 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#6 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#7 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#8 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#9 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#10 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#11 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#12 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#13 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#14 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#15 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#16 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#18 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#19 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#21 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#22 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#23 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#24 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#25 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#26 {main}
+  thrown in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:17:29 America/Los_Angeles] 2023-12-08T15:17:29-08:00 [critical] Uncaught Error: Cannot assign null to property Leantime\Core\Controller::$response of type Symfony\Component\HttpFoundation\Response
+[08-Dec-2023 15:17:35 America/Los_Angeles] 2023-12-08T15:17:35-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:17:35 America/Los_Angeles] 2023-12-08T15:17:35-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:17:35 America/Los_Angeles] 2023-12-08T15:17:35-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:17:40 America/Los_Angeles] 2023-12-08T15:17:40-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:18:15 America/Los_Angeles] 2023-12-08T15:18:15-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:18:26 America/Los_Angeles] 2023-12-08T15:18:26-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:18:28 America/Los_Angeles] 2023-12-08T15:18:28-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:18:28 America/Los_Angeles] 2023-12-08T15:18:28-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:18:45 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:19:25 America/Los_Angeles] PHP Fatal error:  Uncaught Exception: DateTimeZone::__construct(): Unknown or bad timezone () in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php:101
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php(101): DateTimeZone->__construct('')
+#1 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(77): Leantime\Domain\Widgets\Hxcontrollers\Welcome->get()
+#2 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#3 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#6 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#7 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#8 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#9 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#10 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#11 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#12 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#13 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#14 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#15 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#16 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#18 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#19 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#21 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#22 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#23 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#24 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#25 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#26 {main}
+  thrown in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:19:25 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:19:26 America/Los_Angeles] Command Output: 
+  2023-12-08 15:19:26 Running [Callback] ........................... 34ms DONE
+
+
+[08-Dec-2023 15:19:26 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:19:26 America/Los_Angeles] 2023-12-08T15:19:26-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:20:07 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:20:07 America/Los_Angeles] PHP Fatal error:  Uncaught Exception: DateTimeZone::__construct(): Unknown or bad timezone () in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php:101
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php(101): DateTimeZone->__construct('')
+#1 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(77): Leantime\Domain\Widgets\Hxcontrollers\Welcome->get()
+#2 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#3 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#6 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#7 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#8 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#9 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#10 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#11 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#12 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#13 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#14 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#15 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#16 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#18 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#19 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#21 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#22 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#23 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#24 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#25 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#26 {main}
+  thrown in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 101
+[08-Dec-2023 15:20:15 America/Los_Angeles] 2023-12-08T15:20:15-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:20:18 America/Los_Angeles] 2023-12-08T15:20:18-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:20:18 America/Los_Angeles] 2023-12-08T15:20:18-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:20:23 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:20:23 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:20:23 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php on line 50
+[08-Dec-2023 15:20:23 America/Los_Angeles] PHP Fatal error:  Uncaught Exception: DateTimeZone::__construct(): Unknown or bad timezone () in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php:50
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php(50): DateTimeZone->__construct('')
+#1 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/filesystem/Filesystem.php(109): require('/Volumes/Source...')
+#2 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/filesystem/Filesystem.php(110): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#3 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire('/Volumes/Source...', Array)
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/CompilerEngine.php(70): Illuminate\View\Engines\PhpEngine->evaluatePath('/Volumes/Source...', Array)
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(195): Illuminate\View\Engines\CompilerEngine->get('/Volumes/Source...', Array)
+#6 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(178): Illuminate\View\View->getContents()
+#7 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(147): Illuminate\View\View->renderContents()
+#8 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(117): Illuminate\View\View->render()
+#9 /Volumes/Source/Sites/leantime-oss/app/Core/Template.php(468): Illuminate\View\View->fragmentIf(false, '')
+#10 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(79): Leantime\Core\Template->displayFragment('widgets::partia...', '')
+#11 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#12 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#13 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#14 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#15 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#16 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#18 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#19 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#21 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#22 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#23 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#24 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#25 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#26 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#27 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#28 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#29 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#30 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#31 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#32 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#33 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#34 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#35 {main}
+
+Next Illuminate\View\ViewException: DateTimeZone::__construct(): Unknown or bad timezone () (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Templates/partials/welcome.blade.php) in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php:50
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/PhpEngine.php(60): Illuminate\View\Engines\CompilerEngine->handleViewException(Object(Exception), 2)
+#1 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/CompilerEngine.php(70): Illuminate\View\Engines\PhpEngine->evaluatePath('/Volumes/Source...', Array)
+#2 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(195): Illuminate\View\Engines\CompilerEngine->get('/Volumes/Source...', Array)
+#3 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(178): Illuminate\View\View->getContents()
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(147): Illuminate\View\View->renderContents()
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(117): Illuminate\View\View->render()
+#6 /Volumes/Source/Sites/leantime-oss/app/Core/Template.php(468): Illuminate\View\View->fragmentIf(false, '')
+#7 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(79): Leantime\Core\Template->displayFragment('widgets::partia...', '')
+#8 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#9 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#10 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#11 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#12 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#13 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#14 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#15 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#16 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#18 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#19 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#21 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#22 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#23 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#24 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#25 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#26 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#27 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#28 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#29 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#30 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#31 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#32 {main}
+  thrown in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php on line 50
+[08-Dec-2023 15:21:15 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:21:15 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:21:15 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:21:15 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php on line 50
+[08-Dec-2023 15:21:15 America/Los_Angeles] PHP Fatal error:  Uncaught Exception: DateTimeZone::__construct(): Unknown or bad timezone () in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php:50
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php(50): DateTimeZone->__construct('')
+#1 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/filesystem/Filesystem.php(109): require('/Volumes/Source...')
+#2 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/filesystem/Filesystem.php(110): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#3 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/PhpEngine.php(58): Illuminate\Filesystem\Filesystem->getRequire('/Volumes/Source...', Array)
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/CompilerEngine.php(70): Illuminate\View\Engines\PhpEngine->evaluatePath('/Volumes/Source...', Array)
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(195): Illuminate\View\Engines\CompilerEngine->get('/Volumes/Source...', Array)
+#6 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(178): Illuminate\View\View->getContents()
+#7 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(147): Illuminate\View\View->renderContents()
+#8 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(117): Illuminate\View\View->render()
+#9 /Volumes/Source/Sites/leantime-oss/app/Core/Template.php(468): Illuminate\View\View->fragmentIf(false, '')
+#10 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(79): Leantime\Core\Template->displayFragment('widgets::partia...', '')
+#11 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#12 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#13 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#14 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#15 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#16 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#18 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#19 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#21 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#22 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#23 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#24 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#25 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#26 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#27 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#28 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#29 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#30 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#31 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#32 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#33 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#34 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#35 {main}
+
+Next Illuminate\View\ViewException: DateTimeZone::__construct(): Unknown or bad timezone () (View: /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Templates/partials/welcome.blade.php) in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php:50
+Stack trace:
+#0 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/PhpEngine.php(60): Illuminate\View\Engines\CompilerEngine->handleViewException(Object(Exception), 1)
+#1 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/Engines/CompilerEngine.php(70): Illuminate\View\Engines\PhpEngine->evaluatePath('/Volumes/Source...', Array)
+#2 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(195): Illuminate\View\Engines\CompilerEngine->get('/Volumes/Source...', Array)
+#3 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(178): Illuminate\View\View->getContents()
+#4 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(147): Illuminate\View\View->renderContents()
+#5 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/view/View.php(117): Illuminate\View\View->render()
+#6 /Volumes/Source/Sites/leantime-oss/app/Core/Template.php(468): Illuminate\View\View->fragmentIf(false, '')
+#7 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(79): Leantime\Core\Template->displayFragment('widgets::partia...', '')
+#8 /Volumes/Source/Sites/leantime-oss/app/Core/HtmxController.php(45): Leantime\Core\HtmxController->executeActions()
+#9 [internal function]: Leantime\Core\HtmxController->__construct(Object(Leantime\Core\HtmxRequest), Object(Leantime\Core\Template))
+#10 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#11 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(770): Illuminate\Container\Container->build('Leantime\\Domain...')
+#12 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/container/Container.php(706): Illuminate\Container\Container->resolve('Leantime\\Domain...', Array)
+#13 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(131): Illuminate\Container\Container->make('Leantime\\Domain...')
+#14 /Volumes/Source/Sites/leantime-oss/app/Core/Frontcontroller.php(75): Leantime\Core\Frontcontroller::executeAction('widgets.welcome', Array)
+#15 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Leantime\Core\Frontcontroller::dispatch()
+#16 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(141): Leantime\Core\HttpKernel->Leantime\Core\{closure}(Object(Leantime\Core\HtmxRequest))
+#17 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/CurrentProject.php(25): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#18 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\CurrentProject->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#19 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Auth.php(88): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#20 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Auth->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#21 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Updated.php(33): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#22 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Updated->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#23 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/Installed.php(53): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#24 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\Installed->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#25 /Volumes/Source/Sites/leantime-oss/app/Core/Middleware/InitialHeaders.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#26 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(180): Leantime\Core\Middleware\InitialHeaders->handle(Object(Leantime\Core\HtmxRequest), Object(Closure))
+#27 /Volumes/Source/Sites/leantime-oss/vendor/illuminate/pipeline/Pipeline.php(116): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Leantime\Core\HtmxRequest))
+#28 /Volumes/Source/Sites/leantime-oss/app/Core/HttpKernel.php(46): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#29 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(250): Leantime\Core\HttpKernel->handle(Object(Leantime\Core\HtmxRequest))
+#30 /Volumes/Source/Sites/leantime-oss/app/Core/Bootloader.php(165): Leantime\Core\Bootloader->handleRequest()
+#31 /Volumes/Source/Sites/leantime-oss/public/index.php(14): Leantime\Core\Bootloader->boot()
+#32 {main}
+  thrown in /Volumes/Source/Sites/leantime-oss/cache/views/89122d0755324905d5112a17734aeffdc7586501.php on line 50
+[08-Dec-2023 15:21:15 America/Los_Angeles] Command Output: 
+  2023-12-08 15:21:15 Running [Callback] ........................... 29ms DONE
+
+
+[08-Dec-2023 15:21:15 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:21:15 America/Los_Angeles] 2023-12-08T15:21:15-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:21:36 America/Los_Angeles] 2023-12-08T15:21:36-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:21:37 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:21:37 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:21:38 America/Los_Angeles] 2023-12-08T15:21:38-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:21:38 America/Los_Angeles] 2023-12-08T15:21:38-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:22:35 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:22:36 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:22:36 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:22:36 America/Los_Angeles] Command Output: 
+  2023-12-08 15:22:36 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 15:22:36 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:22:36 America/Los_Angeles] 2023-12-08T15:22:36-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:22:44 America/Los_Angeles] 2023-12-08T15:22:44-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:22:45 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:22:45 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:22:46 America/Los_Angeles] 2023-12-08T15:22:46-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:22:46 America/Los_Angeles] 2023-12-08T15:22:46-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:23:29 America/Los_Angeles] 2023-12-08T15:23:29-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:23:30 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:23:30 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:23:30 America/Los_Angeles] 2023-12-08T15:23:30-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:23:31 America/Los_Angeles] 2023-12-08T15:23:31-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:24:28 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:24:28 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:24:28 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:24:29 America/Los_Angeles] Command Output: 
+  2023-12-08 15:24:29 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:24:29 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:24:29 America/Los_Angeles] 2023-12-08T15:24:29-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:25:29 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:25:29 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:25:29 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:25:29 America/Los_Angeles] Command Output: 
+  2023-12-08 15:25:29 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 15:25:29 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:25:29 America/Los_Angeles] 2023-12-08T15:25:29-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:26:29 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:26:30 America/Los_Angeles] Command Output: 
+  2023-12-08 15:26:30 Running [Callback] ........................... 31ms DONE
+
+
+[08-Dec-2023 15:26:30 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:26:30 America/Los_Angeles] 2023-12-08T15:26:30-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:26:30 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:26:30 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:27:29 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:27:29 America/Los_Angeles] Command Output: 
+  2023-12-08 15:27:29 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:27:29 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:27:29 America/Los_Angeles] 2023-12-08T15:27:29-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:27:32 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:27:32 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:28:37 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:28:37 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:28:37 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:28:38 America/Los_Angeles] Command Output: 
+  2023-12-08 15:28:38 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 15:28:38 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:28:38 America/Los_Angeles] 2023-12-08T15:28:38-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:28:42 America/Los_Angeles] 2023-12-08T15:28:42-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:28:43 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:28:43 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:28:44 America/Los_Angeles] 2023-12-08T15:28:44-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:28:44 America/Los_Angeles] 2023-12-08T15:28:44-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:28:49 America/Los_Angeles] 2023-12-08T15:28:49-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:28:49 America/Los_Angeles] 2023-12-08T15:28:49-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:28:50 America/Los_Angeles] 2023-12-08T15:28:50-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:11 America/Los_Angeles] 2023-12-08T15:29:11-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:12 America/Los_Angeles] 2023-12-08T15:29:12-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:12 America/Los_Angeles] 2023-12-08T15:29:12-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:26 America/Los_Angeles] 2023-12-08T15:29:26-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:27 America/Los_Angeles] 2023-12-08T15:29:27-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:27 America/Los_Angeles] 2023-12-08T15:29:27-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:33 America/Los_Angeles] 2023-12-08T15:29:33-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:34 America/Los_Angeles] 2023-12-08T15:29:34-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:29:34 America/Los_Angeles] 2023-12-08T15:29:34-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:13 America/Los_Angeles] 2023-12-08T15:30:13-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:13 America/Los_Angeles] 2023-12-08T15:30:13-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:14 America/Los_Angeles] 2023-12-08T15:30:14-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:18 America/Los_Angeles] 2023-12-08T15:30:18-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:19 America/Los_Angeles] 2023-12-08T15:30:19-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:19 America/Los_Angeles] 2023-12-08T15:30:19-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:35 America/Los_Angeles] 2023-12-08T15:30:35-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:36 America/Los_Angeles] 2023-12-08T15:30:36-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:36 America/Los_Angeles] 2023-12-08T15:30:36-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:41 America/Los_Angeles] 2023-12-08T15:30:41-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:41 America/Los_Angeles] 2023-12-08T15:30:41-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:41 America/Los_Angeles] 2023-12-08T15:30:41-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:48 America/Los_Angeles] 2023-12-08T15:30:48-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:49 America/Los_Angeles] 2023-12-08T15:30:49-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:50 America/Los_Angeles] 2023-12-08T15:30:50-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:54 America/Los_Angeles] 2023-12-08T15:30:54-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:55 America/Los_Angeles] 2023-12-08T15:30:55-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:30:55 America/Los_Angeles] 2023-12-08T15:30:55-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:31:54 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:31:54 America/Los_Angeles] Command Output: 
+  2023-12-08 15:31:54 Running [Callback] ........................... 22ms DONE
+
+
+[08-Dec-2023 15:31:54 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:31:54 America/Los_Angeles] 2023-12-08T15:31:54-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:32:18 America/Los_Angeles] 2023-12-08T15:32:18-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:32:18 America/Los_Angeles] 2023-12-08T15:32:18-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:32:18 America/Los_Angeles] 2023-12-08T15:32:18-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:33:03 America/Los_Angeles] 2023-12-08T15:33:03-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:33:03 America/Los_Angeles] 2023-12-08T15:33:03-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:33:04 America/Los_Angeles] 2023-12-08T15:33:04-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).

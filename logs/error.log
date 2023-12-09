@@ -211519,3 +211519,890 @@ Stack trace:
 [08-Dec-2023 15:33:03 America/Los_Angeles] 2023-12-08T15:33:03-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
 [08-Dec-2023 15:33:03 America/Los_Angeles] 2023-12-08T15:33:03-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
 [08-Dec-2023 15:33:04 America/Los_Angeles] 2023-12-08T15:33:04-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:34:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:34:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:34:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:34:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:34:04 America/Los_Angeles] 2023-12-08T15:34:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:35:02 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:35:03 America/Los_Angeles] Command Output: 
+  2023-12-08 15:35:03 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 15:35:03 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:35:03 America/Los_Angeles] 2023-12-08T15:35:03-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:35:05 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:35:05 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:35:06 America/Los_Angeles] 2023-12-08T15:35:06-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:35:06 America/Los_Angeles] 2023-12-08T15:35:06-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:35:06 America/Los_Angeles] 2023-12-08T15:35:06-08:00 [critical] Uncaught Exception: The HTTP status code is not a redirect ("404" given).
+[08-Dec-2023 15:36:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:36:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:36:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:36:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:36:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:36:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:36:04 America/Los_Angeles] 2023-12-08T15:36:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:37:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:37:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:37:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:37:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:37:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:37:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:37:04 America/Los_Angeles] 2023-12-08T15:37:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:38:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:38:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:38:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:38:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:38:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:38:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:38:04 America/Los_Angeles] 2023-12-08T15:38:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:39:04 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:39:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:39:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:39:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:39:04 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 15:39:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:39:04 America/Los_Angeles] 2023-12-08T15:39:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:40:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:40:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:40:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:40:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:40:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:40:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:40:04 America/Los_Angeles] 2023-12-08T15:40:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:41:04 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:41:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:41:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:41:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:41:04 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 15:41:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:41:04 America/Los_Angeles] 2023-12-08T15:41:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:42:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:42:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:42:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:42:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:42:04 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 15:42:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:42:04 America/Los_Angeles] 2023-12-08T15:42:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:43:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:43:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:43:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:43:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:43:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:43:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:43:04 America/Los_Angeles] 2023-12-08T15:43:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:44:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:44:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:44:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:44:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:44:04 Running [Callback] ........................... 22ms DONE
+
+
+[08-Dec-2023 15:44:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:44:04 America/Los_Angeles] 2023-12-08T15:44:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:45:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:45:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:45:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:45:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:45:04 Running [Callback] ........................... 27ms DONE
+
+
+[08-Dec-2023 15:45:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:45:04 America/Los_Angeles] 2023-12-08T15:45:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:46:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:46:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:46:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:46:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:46:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:46:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:46:04 America/Los_Angeles] 2023-12-08T15:46:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:47:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:47:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:47:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:47:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:47:04 Running [Callback] ........................... 31ms DONE
+
+
+[08-Dec-2023 15:47:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:47:04 America/Los_Angeles] 2023-12-08T15:47:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:48:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:48:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:48:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:48:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:48:04 Running [Callback] ........................... 32ms DONE
+
+
+[08-Dec-2023 15:48:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:48:04 America/Los_Angeles] 2023-12-08T15:48:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:49:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:49:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:49:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:49:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:49:04 Running [Callback] ........................... 22ms DONE
+
+
+[08-Dec-2023 15:49:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:49:04 America/Los_Angeles] 2023-12-08T15:49:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:50:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:50:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:50:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:50:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:50:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:50:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:50:04 America/Los_Angeles] 2023-12-08T15:50:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:51:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:51:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:51:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:51:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:51:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 15:51:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:51:04 America/Los_Angeles] 2023-12-08T15:51:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:52:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:52:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:52:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:52:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:52:04 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 15:52:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:52:04 America/Los_Angeles] 2023-12-08T15:52:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:53:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:53:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:53:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:53:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:53:04 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 15:53:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:53:04 America/Los_Angeles] 2023-12-08T15:53:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:54:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:54:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:54:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:54:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:54:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:54:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:54:04 America/Los_Angeles] 2023-12-08T15:54:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:55:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:55:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:55:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:55:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:55:04 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 15:55:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:55:04 America/Los_Angeles] 2023-12-08T15:55:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:56:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:56:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:56:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:56:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:56:04 Running [Callback] ........................... 29ms DONE
+
+
+[08-Dec-2023 15:56:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:56:04 America/Los_Angeles] 2023-12-08T15:56:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:57:04 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:57:05 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:57:05 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:57:05 America/Los_Angeles] Command Output: 
+  2023-12-08 15:57:05 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:57:05 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:57:05 America/Los_Angeles] 2023-12-08T15:57:05-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:58:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:58:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:58:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:58:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:58:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:58:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:58:04 America/Los_Angeles] 2023-12-08T15:58:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 15:59:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 15:59:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 15:59:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 15:59:04 America/Los_Angeles] Command Output: 
+  2023-12-08 15:59:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 15:59:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 15:59:04 America/Los_Angeles] 2023-12-08T15:59:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:00:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:00:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:00:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:00:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:00:04 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 16:00:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:00:04 America/Los_Angeles] 2023-12-08T16:00:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:01:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:01:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:01:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:01:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:01:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:01:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:01:04 America/Los_Angeles] 2023-12-08T16:01:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:02:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:02:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:02:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:02:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:02:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:02:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:02:04 America/Los_Angeles] 2023-12-08T16:02:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:03:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:03:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:03:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:03:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:03:04 Running [Callback] ........................... 29ms DONE
+
+
+[08-Dec-2023 16:03:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:03:04 America/Los_Angeles] 2023-12-08T16:03:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:04:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:04:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:04:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:04:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:04:04 Running [Callback] ........................... 38ms DONE
+
+
+[08-Dec-2023 16:04:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:04:04 America/Los_Angeles] 2023-12-08T16:04:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:05:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:05:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:05:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:05:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:05:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:05:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:05:04 America/Los_Angeles] 2023-12-08T16:05:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:06:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:06:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:06:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:06:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:06:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:06:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:06:04 America/Los_Angeles] 2023-12-08T16:06:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:07:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:07:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:07:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:07:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:07:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:07:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:07:04 America/Los_Angeles] 2023-12-08T16:07:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:08:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:08:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:08:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:08:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:08:04 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 16:08:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:08:04 America/Los_Angeles] 2023-12-08T16:08:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:09:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:09:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:09:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:09:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:09:04 Running [Callback] ........................... 36ms DONE
+
+
+[08-Dec-2023 16:09:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:09:04 America/Los_Angeles] 2023-12-08T16:09:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:10:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:10:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:10:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:10:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:10:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:10:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:10:04 America/Los_Angeles] 2023-12-08T16:10:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:11:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:11:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:11:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:11:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:11:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:11:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:11:04 America/Los_Angeles] 2023-12-08T16:11:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:12:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:12:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:12:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:12:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:12:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:12:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:12:04 America/Los_Angeles] 2023-12-08T16:12:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:13:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:13:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:13:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:13:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:13:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:13:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:13:04 America/Los_Angeles] 2023-12-08T16:13:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:14:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:14:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:14:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:14:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:14:04 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 16:14:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:14:04 America/Los_Angeles] 2023-12-08T16:14:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:15:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:15:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:15:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:15:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:15:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:15:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:15:04 America/Los_Angeles] 2023-12-08T16:15:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:16:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:16:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:16:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:16:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:16:04 America/Los_Angeles] 2023-12-08T16:16:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:16:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:16:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:17:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:17:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:17:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:17:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:17:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:17:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:17:04 America/Los_Angeles] 2023-12-08T16:17:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:18:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:18:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:18:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:18:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:18:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:18:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:18:04 America/Los_Angeles] 2023-12-08T16:18:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:19:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:19:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:19:04 Running [Callback] ........................... 30ms DONE
+
+
+[08-Dec-2023 16:19:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:19:04 America/Los_Angeles] 2023-12-08T16:19:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:19:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:19:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:20:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:20:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:20:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:20:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:20:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:20:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:20:04 America/Los_Angeles] 2023-12-08T16:20:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:21:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:21:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:21:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:21:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:21:04 America/Los_Angeles] 2023-12-08T16:21:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:21:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:21:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:22:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:22:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:22:04 Running [Callback] ........................... 27ms DONE
+
+
+[08-Dec-2023 16:22:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:22:04 America/Los_Angeles] 2023-12-08T16:22:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:22:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:22:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:23:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:23:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:23:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:23:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:23:04 America/Los_Angeles] 2023-12-08T16:23:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:23:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:23:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:24:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:24:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:24:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:24:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:24:04 Running [Callback] ........................... 27ms DONE
+
+
+[08-Dec-2023 16:24:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:24:04 America/Los_Angeles] 2023-12-08T16:24:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:25:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:25:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:25:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:25:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:25:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:25:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:25:04 America/Los_Angeles] 2023-12-08T16:25:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:26:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:26:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:26:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:26:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:26:04 Running [Callback] ........................... 40ms DONE
+
+
+[08-Dec-2023 16:26:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:26:04 America/Los_Angeles] 2023-12-08T16:26:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:27:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:27:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:27:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:27:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:27:04 America/Los_Angeles] 2023-12-08T16:27:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:27:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:27:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:28:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:28:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:28:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:28:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:28:04 America/Los_Angeles] 2023-12-08T16:28:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:28:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:28:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:29:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:29:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:29:04 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 16:29:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:29:04 America/Los_Angeles] 2023-12-08T16:29:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:29:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:29:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:30:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:30:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:30:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:30:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:30:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:30:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:30:04 America/Los_Angeles] 2023-12-08T16:30:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:31:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:31:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:31:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:31:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:31:04 America/Los_Angeles] 2023-12-08T16:31:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:31:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:31:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:32:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:32:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:32:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:32:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:32:04 America/Los_Angeles] 2023-12-08T16:32:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:32:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:32:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:33:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:33:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:33:04 Running [Callback] ........................... 30ms DONE
+
+
+[08-Dec-2023 16:33:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:33:04 America/Los_Angeles] 2023-12-08T16:33:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:33:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:33:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:34:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:34:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:34:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:34:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:34:04 America/Los_Angeles] 2023-12-08T16:34:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:34:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:34:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:35:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:35:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:35:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:35:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:35:04 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 16:35:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:35:04 America/Los_Angeles] 2023-12-08T16:35:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:36:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:36:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:36:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:36:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:36:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:36:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:36:04 America/Los_Angeles] 2023-12-08T16:36:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:37:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:37:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:37:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:37:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:37:04 Running [Callback] ........................... 22ms DONE
+
+
+[08-Dec-2023 16:37:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:37:04 America/Los_Angeles] 2023-12-08T16:37:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:38:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:38:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:38:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:38:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:38:04 America/Los_Angeles] 2023-12-08T16:38:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:38:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:38:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:39:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:39:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:39:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:39:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:39:04 America/Los_Angeles] 2023-12-08T16:39:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:39:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:39:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:40:03 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:40:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:40:04 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:40:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:40:04 America/Los_Angeles] 2023-12-08T16:40:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:40:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:40:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:41:04 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:41:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:41:04 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:41:04 America/Los_Angeles] Command Output: 
+  2023-12-08 16:41:04 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:41:04 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:41:04 America/Los_Angeles] 2023-12-08T16:41:04-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:42:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:42:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:42:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:42:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:42:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 16:42:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:42:58 America/Los_Angeles] 2023-12-08T16:42:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:43:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:43:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:43:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:43:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:43:58 America/Los_Angeles] 2023-12-08T16:43:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:44:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:44:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:44:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:44:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:44:58 Running [Callback] ........................... 42ms DONE
+
+
+[08-Dec-2023 16:44:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:44:58 America/Los_Angeles] 2023-12-08T16:44:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:45:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:45:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:45:58 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:45:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:45:58 America/Los_Angeles] 2023-12-08T16:45:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:46:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:46:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:46:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:46:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:46:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:46:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:46:58 America/Los_Angeles] 2023-12-08T16:46:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:47:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:47:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:47:58 Running [Callback] ........................... 29ms DONE
+
+
+[08-Dec-2023 16:47:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:47:58 America/Los_Angeles] 2023-12-08T16:47:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:48:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:48:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:48:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:48:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:48:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:48:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:48:58 America/Los_Angeles] 2023-12-08T16:48:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:49:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:49:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:49:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:49:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:49:58 America/Los_Angeles] 2023-12-08T16:49:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:50:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:50:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:50:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:50:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:50:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 16:50:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:50:58 America/Los_Angeles] 2023-12-08T16:50:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:51:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:51:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:51:58 Running [Callback] ........................... 30ms DONE
+
+
+[08-Dec-2023 16:51:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:51:58 America/Los_Angeles] 2023-12-08T16:51:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:52:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:52:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:52:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:52:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:52:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 16:52:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:52:58 America/Los_Angeles] 2023-12-08T16:52:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:53:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:53:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:53:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:53:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:53:58 America/Los_Angeles] 2023-12-08T16:53:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:54:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:54:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:54:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:54:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:54:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:54:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:54:58 America/Los_Angeles] 2023-12-08T16:54:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:55:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:55:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:55:58 Running [Callback] ........................... 34ms DONE
+
+
+[08-Dec-2023 16:55:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:55:58 America/Los_Angeles] 2023-12-08T16:55:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:56:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:56:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:56:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:56:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:56:58 Running [Callback] ........................... 35ms DONE
+
+
+[08-Dec-2023 16:56:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:56:58 America/Los_Angeles] 2023-12-08T16:56:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:57:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:57:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:57:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 16:57:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:57:58 America/Los_Angeles] 2023-12-08T16:57:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:58:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:58:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:58:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:58:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:58:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 16:58:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:58:58 America/Los_Angeles] 2023-12-08T16:58:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 16:59:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 16:59:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 16:59:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 16:59:58 America/Los_Angeles] Command Output: 
+  2023-12-08 16:59:58 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 16:59:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 16:59:58 America/Los_Angeles] 2023-12-08T16:59:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:00:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:00:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:00:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 17:00:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:00:58 America/Los_Angeles] 2023-12-08T17:00:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:01:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:01:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:01:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:01:59 America/Los_Angeles] Command Output: 
+  2023-12-08 17:01:58 Running [Callback] ........................... 34ms DONE
+
+
+[08-Dec-2023 17:01:59 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:01:59 America/Los_Angeles] 2023-12-08T17:01:59-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:02:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:02:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:02:58 Running [Callback] ........................... 26ms DONE
+
+
+[08-Dec-2023 17:02:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:02:58 America/Los_Angeles] 2023-12-08T17:02:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:03:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:03:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:03:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:03:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:03:58 Running [Callback] ........................... 29ms DONE
+
+
+[08-Dec-2023 17:03:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:03:58 America/Los_Angeles] 2023-12-08T17:03:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:04:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:04:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:04:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 17:04:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:04:58 America/Los_Angeles] 2023-12-08T17:04:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:05:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:05:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:05:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:05:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:05:58 Running [Callback] ........................... 24ms DONE
+
+
+[08-Dec-2023 17:05:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:05:58 America/Los_Angeles] 2023-12-08T17:05:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:06:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:06:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:06:58 Running [Callback] ........................... 31ms DONE
+
+
+[08-Dec-2023 17:06:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:06:58 America/Los_Angeles] 2023-12-08T17:06:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:07:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:07:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:07:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:07:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:07:58 Running [Callback] ........................... 40ms DONE
+
+
+[08-Dec-2023 17:07:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:07:58 America/Los_Angeles] 2023-12-08T17:07:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:08:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:08:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:08:58 Running [Callback] ........................... 27ms DONE
+
+
+[08-Dec-2023 17:08:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:08:58 America/Los_Angeles] 2023-12-08T17:08:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:09:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:09:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:09:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:09:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:09:58 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 17:09:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:09:58 America/Los_Angeles] 2023-12-08T17:09:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:10:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:10:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:10:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 17:10:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:10:58 America/Los_Angeles] 2023-12-08T17:10:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:11:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:11:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:11:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:11:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:11:58 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 17:11:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:11:58 America/Los_Angeles] 2023-12-08T17:11:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:12:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:12:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:12:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 17:12:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:12:58 America/Los_Angeles] 2023-12-08T17:12:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:13:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:13:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:13:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:13:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:13:58 Running [Callback] ........................... 28ms DONE
+
+
+[08-Dec-2023 17:13:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:13:58 America/Los_Angeles] 2023-12-08T17:13:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:14:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:14:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:14:58 Running [Callback] ........................... 25ms DONE
+
+
+[08-Dec-2023 17:14:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:14:58 America/Los_Angeles] 2023-12-08T17:14:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".
+[08-Dec-2023 17:15:58 America/Los_Angeles] Cron run started
+[08-Dec-2023 17:15:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 102
+[08-Dec-2023 17:15:58 America/Los_Angeles] PHP Warning:  Undefined array key "usersettings.timezone" in /Volumes/Source/Sites/leantime-oss/app/Domain/Widgets/Hxcontrollers/Welcome.php on line 109
+[08-Dec-2023 17:15:58 America/Los_Angeles] Command Output: 
+  2023-12-08 17:15:58 Running [Callback] ........................... 23ms DONE
+
+
+[08-Dec-2023 17:15:58 America/Los_Angeles] Cron run finished
+[08-Dec-2023 17:15:58 America/Los_Angeles] 2023-12-08T17:15:58-08:00 [info] User Deprecated: The "Illuminate\Contracts\Debug\ExceptionHandler::renderForConsole()" method is considered internal This method is not meant to be used or overwritten outside the framework. It may change without further notice. You should not extend it from "Leantime\Core\ExceptionHandler".

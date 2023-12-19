@@ -3,6 +3,7 @@
 namespace Leantime\Domain\Widgets\Hxcontrollers;
 
 use Leantime\Core\HtmxController;
+use Leantime\Domain\Menu\Services\Menu;
 use Leantime\Domain\Timesheets\Services\Timesheets;
 use Leantime\Domain\Projects\Services\Projects as ProjectService;
 use Leantime\Domain\Tickets\Services\Tickets as TicketService;
@@ -27,6 +28,8 @@ class MyProjects extends HtmxController
     private SettingRepository $settingRepo;
     private CalendarRepository $calendarRepo;
 
+    private Menu $menuService;
+
     /**
      * Controller constructor
      *
@@ -40,7 +43,8 @@ class MyProjects extends HtmxController
         TimesheetService $timesheetsService,
         ReportService $reportsService,
         SettingRepository $settingRepo,
-        CalendarRepository $calendarRepo
+        CalendarRepository $calendarRepo,
+        Menu $menuService
     ) {
         $this->projectsService = $projectsService;
         $this->ticketsService = $ticketsService;
@@ -49,6 +53,7 @@ class MyProjects extends HtmxController
         $this->reportsService = $reportsService;
         $this->settingRepo = $settingRepo;
         $this->calendarRepo = $calendarRepo;
+        $this->menuService = $menuService;
 
         $_SESSION['lastPage'] = BASE_URL . "/dashboard/home";
     }
@@ -63,6 +68,9 @@ class MyProjects extends HtmxController
         $i = 0;
 
         $clientId = "";
+
+        $this->tpl->assign("background", $_GET['noBackground'] ?? "");
+        $this->tpl->assign("type", $_GET['type'] ?? "simple");
 
         if (is_array($allprojects)) {
             foreach ($allprojects as $project) {
@@ -83,6 +91,9 @@ class MyProjects extends HtmxController
             }
         }
 
+        $projectTypeAvatars = $this->menuService->getProjectTypeAvatars();
+
+        $this->tpl->assign("projectTypeAvatars", $projectTypeAvatars);
 
         $this->tpl->assign("allProjects", $projectResults);
     }

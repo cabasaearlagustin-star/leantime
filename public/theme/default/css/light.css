@@ -24,7 +24,7 @@
     --primary-background: rgba(255, 255, 255, 0.8);
     --secondary-background: rgba(255, 255, 255, 1);
 
-    --layered-background: rgba(255, 255, 255, 0.7);
+    --layered-background: rgba(255, 255, 255, 0.9);
     --light-layered-background: rgba(255, 255, 255, 0.4);
 
     --primary-font-color: #555;
@@ -34,7 +34,7 @@
     --solid-neutral:rgba(200, 200, 200, 1);
     --neutral-background: rgba(240, 240, 240, 0.5);
 
-    --col-title-bg: rgb(244, 244, 246, 0.9);
+    --col-title-bg: rgb(255, 255, 255, 1);
     --col-content-bg:  rgba(255,255,255, 0.8);
     --col-hover-bg: rgba(199, 199, 209, 0.5);
     --col-row-striped:rgba(255,255,255,0.3);
@@ -47,7 +47,7 @@
     --content-bg: var(--secondary-background);
 
     --glass-blur: blur( 4px );
-    --glass-background: rgba(255,255,255,0.8);
+    --glass-background: rgba(255,255,255,0.9);
     --glass-border: 1px solid rgba(255,255,255,1);
 
     --main-action-bg: var(--accent1);
@@ -101,7 +101,7 @@
     --font-size-xxl: 20px;
     --font-size-xxxl: 24px;
 
-    --main-border-color:rgba(240,240,240, 0.9);
+    --main-border-color:rgba(220,220,220, 1);
     --main-border-color-hover:rgba(200,200,200, 0.9);
     --min-shadow: 0px 1px 3px rgba(0 0 0 / 10%), 0px 0px 1px rgba(0 0 0 / 5%);
     --regular-shadow: 0px 1px 3px rgba(0 0 0 / 20%), 0px 0px 0px rgba(0 0 0 / 10%);
@@ -117,7 +117,7 @@
     --kanban-col-title-bg: var(--col-title-bg);
     --kanban-col-title-color:var(--primary-font-color);
     --kanban-card-bg: var(--layered-background);
-    --kanban-card-hover: var(--col-title-bg);
+    --kanban-card-hover: rgba(240, 240, 240, 0.8);
 
 
     --accordion-header-bg: var(--secondary-action-bg);
